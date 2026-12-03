@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arena das Ferramentas</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f0f4ff 0%, #e6f7ff 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            color: #2d3748;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #718096;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+
+        .card .icone {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-size: 1.25rem;
+            color: #2d3748;
+            margin-bottom: 8px;
+        }
+
+        .card p {
+            font-size: 0.9rem;
+            color: #718096;
+        }
+
+        .card:nth-child(1) { border-top: 5px solid #f59e0b; }
+        .card:nth-child(2) { border-top: 5px solid #10b981; }
+        .card:nth-child(3) { border-top: 5px solid #3b82f6; }
+        .card:nth-child(4) { border-top: 5px solid #8b5cf6; }
+        .card:nth-child(5) { border-top: 5px solid #ec4899; }
+        .card:nth-child(6) { border-top: 5px solid #06b6d4; }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #718096;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 480px) {
+            header h1 { font-size: 1.6rem; }
+            .container { padding: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🔧 Arena das Ferramentas</h1>
+        <p>Ferramentas úteis, simples e rápidas — tudo em um só lugar!</p>
+    </header>
+
+    <div class="container">
+        <div class="card" onclick="alert('Em breve! ✅')">
+            <div class="icone">💰</div>
+            <h3>Calculadora</h3>
+            <p>Conta, divisão de contas e gorjeta</p>
+        </div>
+
+        <div class="card" onclick="alert('Em breve! ✅')">
+            <div class="icone">📏</div>
+            <h3>Conversor de Medidas</h3>
+            <p>Converte qualquer medida rapidamente</p>
+        </div>
+
+        <div class="card" onclick="alert('Em breve! ✅')">
+            <div class="icone">🔑</div>
+            <h3>Gerador de Senhas</h3>
+            <p>Cria senhas fortes e seguras</p>
+        </div>
+
+        <div class="card" onclick="alert('Em breve! ✅')">
+            <div class="icone">💱</div>
+            <h3>Conversor de Moedas</h3>
+            <p>Real, Dólar, Euro e mais</p>
+        </div>
+
+        <div class="card" onclick="alert('Em breve! ✅')">
+            <div class="icone">🖼️</div>
+            <h3>Editor de Imagem</h3>
+            <p>Redimensiona e converte imagens</p>
+        </div>
+
+        <div class="card" onclick="alert('Em breve! ✅')">
+            <div class="icone">✅</div>
+            <h3>Validador de CPF</h3>
+            <p>Verifica se é um CPF válido</p>
+        </div>
+    </div>
+
+    <footer>
+        Arena das Ferramentas © 2026 — Sempre útil, sempre aqui! 💪
+    </footer>
+
+</body>
+</html>
